@@ -4,173 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="logo.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <title>Kartik Hans | Software Engineer &amp; Researcher</title>
 <meta name="description" content="Kartik Hans is a software engineer at Tensormesh working on LLM inference, with research in energy-efficient computing and distributed systems.">
-
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  background: white;
-  color: #272727;
-  font: 1.0625rem/1.55 Georgia, "Times New Roman", serif;
-}
-
-a {
-  color: #174681;
-  text-decoration: none;
-  text-underline-offset: 0.15em;
-}
-
-a:hover,
-a:focus-visible {
-  color: #102d54;
-  text-decoration: underline;
-}
-
-:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
-}
-
-.content {
-  width: min(56rem, calc(100% - 3rem));
-  margin-inline: auto;
-}
-
-.site-nav,
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.15rem;
-}
-
-.site-nav {
-  padding-block: 1rem;
-  border-bottom: 1px solid #b8b8b8;
-}
-
-.hero {
-  display: grid;
-  grid-template-columns: minmax(0, 25rem) minmax(0, 1fr);
-  grid-template-areas: "portrait intro";
-  gap: 1.5rem 2rem;
-  align-items: center;
-  margin-block: 2rem 2.5rem;
-}
-
-.hero-intro {
-  grid-area: intro;
-}
-
-h1 {
-  margin: 0 0 0.75rem;
-  font-size: clamp(2rem, 4.5vw, 2.9rem);
-  line-height: 1.1;
-}
-
-.bio {
-  margin: 0 0 0.75rem;
-}
-
-.email {
-  margin: 0 0 0.75rem;
-  color: #505050;
-  overflow-wrap: anywhere;
-}
-
-.profile-image {
-  grid-area: portrait;
-  display: block;
-  width: 100%;
-  max-width: 25rem;
-  height: auto;
-}
-
-main > section {
-  margin-block: 2rem;
-}
-
-h2 {
-  margin: 0 0 0.9rem;
-  padding-bottom: 0.25rem;
-  border-bottom: 1px solid #b8b8b8;
-  font-size: 1.5rem;
-  line-height: 1.25;
-}
-
-.publication + .publication {
-  margin-top: 1rem;
-}
-
-.publication h3 {
-  margin: 0;
-  font-size: 1.0625rem;
-  line-height: 1.45;
-}
-
-.publication-venue {
-  margin: 0.15rem 0;
-  color: #505050;
-  font-style: italic;
-}
-
-summary {
-  width: fit-content;
-  color: #505050;
-  cursor: pointer;
-  font-size: 0.9375rem;
-}
-
-pre {
-  margin: 0.5rem 0 0;
-  padding: 0.75rem;
-  overflow-x: auto;
-  background: #f5f5f5;
-  font: 0.875rem/1.5 ui-monospace, monospace;
-}
-
-.affiliations {
-  margin: 0;
-  padding-left: 1.2rem;
-}
-
-.affiliations li + li {
-  margin-top: 0.35rem;
-}
-
-.affiliation-date {
-  color: #505050;
-}
-
-main > section > p {
-  margin: 0.35rem 0;
-}
-
-.carbon-badge {
-  margin-top: 2rem;
-  padding-block: 1rem;
-  border-top: 1px solid #b8b8b8;
-}
-
-@media (max-width: 44rem) {
-  .content {
-    width: calc(100% - 2rem);
-  }
-
-  .hero {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-      "intro"
-      "portrait";
-    margin-block: 1.5rem 2rem;
-  }
-}
-</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kartik Hans | Software Engineer &amp; Researcher">
+<meta property="og:description" content="Kartik Hans is a software engineer at Tensormesh working on LLM inference, with research in energy-efficient computing and distributed systems.">
+<meta property="og:url" content="https://kartikhans.github.io/">
+<meta property="og:image" content="https://kartikhans.github.io/img1.png">
+<meta property="og:image:alt" content="Portrait of Kartik Hans">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body>
@@ -180,7 +23,7 @@ main > section > p {
   <a href="index.html" aria-current="page">Home</a>
   <a href="#publications">Publications</a>
   <a href="blogs.html">Blog</a>
-  <a href="travels.html">Travel Photography</a>
+  <a href="travels.html">Photography</a>
 </nav>
 
 <main>
@@ -199,14 +42,22 @@ main > section > p {
   <img class="profile-image" src="img1.png" alt="Portrait of Kartik Hans" width="972" height="864">
 </header>
 
+<section aria-labelledby="research">
+  <h2 id="research">Research Interests</h2>
+  <p>LLM systems, data management, parallel computing, distributed systems, and ML infrastructure.</p>
+</section>
+
 <section aria-labelledby="publications">
 <h2 id="publications">Publications</h2>
 <div class="publication">
-  <h3><a href="https://doi.org/10.1109/MDM71479.2026.00036">Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices</a></h3>
-  <p class="publication-venue">IEEE MDM 2026</p>
-  <details>
-    <summary>BibTeX Citation</summary>
-    <pre>@inproceedings{hans2026datareduction,
+  <h3>Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices</h3>
+  <p class="authors"><strong>Kartik Hans</strong>, Brian T. Nixon, Panos K. Chrysanthis</p>
+  <div class="resources">
+    <span>IEEE MDM 2026</span>
+    <a href="https://doi.org/10.1109/MDM71479.2026.00036" aria-label="Paper: Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices">[paper]</a>
+    <details>
+      <summary aria-label="BibTeX for Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices">[bibtex]</summary>
+      <pre>@inproceedings{hans2026datareduction,
   author = {Kartik Hans and Brian T. Nixon and Panos K. Chrysanthis},
   title = {Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices},
   booktitle = {2026 27th IEEE International Conference on Mobile Data Management (MDM)},
@@ -215,15 +66,19 @@ main > section > p {
   doi = {10.1109/MDM71479.2026.00036},
   publisher = {IEEE}
 }</pre>
-  </details>
+    </details>
+  </div>
 </div>
 
 <div class="publication">
-  <h3><a href="https://doi.org/10.1145/3797248.3815400">CarbonSim: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions</a></h3>
-  <p class="publication-venue">ACM IGSC 2026</p>
-  <details>
-    <summary>BibTeX Citation</summary>
-    <pre>@inproceedings{hans2026carbonsim,
+  <h3>CarbonSim: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions</h3>
+  <p class="authors"><strong>Kartik Hans</strong>, Kaiwen Zhao, Stephen Lee</p>
+  <div class="resources">
+    <span>ACM IGSC 2026</span>
+    <a href="https://doi.org/10.1145/3797248.3815400" aria-label="Paper: CarbonSim: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions">[paper]</a>
+    <details>
+      <summary aria-label="BibTeX for CarbonSim: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions">[bibtex]</summary>
+      <pre>@inproceedings{hans2026carbonsim,
   author = {Kartik Hans and Kaiwen Zhao and Stephen Lee},
   title = {{CarbonSim}: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions},
   booktitle = {Proceedings of the 16th ACM International Green and Sustainable Computing Conference (IGSC 2026)},
@@ -232,15 +87,19 @@ main > section > p {
   doi = {10.1145/3797248.3815400},
   publisher = {ACM}
 }</pre>
-  </details>
+    </details>
+  </div>
 </div>
 
 <div class="publication">
-  <h3><a href="https://www.usenix.org/conference/nsdi20/presentation/yousefi">Liveness Verification of Stateful Network Functions</a></h3>
-  <p class="publication-venue">USENIX NSDI 2020</p>
-  <details>
-    <summary>BibTeX Citation</summary>
-    <pre>@inproceedings{246364,
+  <h3>Liveness Verification of Stateful Network Functions</h3>
+  <p class="authors">Farnaz Yousefi, Anubhavnidhi Abhashkumar, Kausik Subramanian, <strong>Kartik Hans</strong>, Soudeh Ghorbani, Aditya Akella</p>
+  <div class="resources">
+    <span>USENIX NSDI 2020</span>
+    <a href="https://www.usenix.org/conference/nsdi20/presentation/yousefi" aria-label="Paper: Liveness Verification of Stateful Network Functions">[paper]</a>
+    <details>
+      <summary aria-label="BibTeX for Liveness Verification of Stateful Network Functions">[bibtex]</summary>
+      <pre>@inproceedings{246364,
   author = {Farnaz Yousefi and Anubhavnidhi Abhashkumar and Kausik Subramanian and Kartik Hans and Soudeh Ghorbani and Aditya Akella},
   title = {Liveness Verification of Stateful Network Functions},
   booktitle = {17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)},
@@ -252,7 +111,8 @@ main > section > p {
   publisher = {USENIX Association},
   month = feb
 }</pre>
-  </details>
+    </details>
+  </div>
 </div>
 
 </section>
@@ -260,31 +120,26 @@ main > section > p {
 <section aria-labelledby="affiliations">
   <h2 id="affiliations">Past Affiliations</h2>
   <ul class="affiliations">
-    <li><span class="affiliation-date">Jan 2026 – Aug 2026</span> · Software Engineer at Morph Systems.</li>
-    <li><span class="affiliation-date">Jan 2024 – Dec 2025</span> · MS in CS at <a href="https://www.sci.pitt.edu/">School of Computing and Information</a>, University of Pittsburgh, Pittsburgh USA.</li>
-    <li><span class="affiliation-date">Jan 2024 – Dec 2025</span> · PhD Dropout at <a href="https://www.sci.pitt.edu/">School of Computing and Information</a>, University of Pittsburgh, Pittsburgh USA.</li>
-    <li><span class="affiliation-date">Aug 2022 – Dec 2023</span> · Data Integration Engineer at <a href="https://c3.ai/">C3 AI</a>, Bengaluru IN.</li>
-    <li><span class="affiliation-date">Nov 2021 – Aug 2022</span> · Data Engineer at <a href="https://www.goldcast.io/">Goldcast</a>, Bengaluru IN.</li>
-    <li><span class="affiliation-date">Dec 2020 – Nov 2021</span> · Machine Learning Engineer at <a href="https://www.brightmoney.co/">Bright Money</a>, Bengaluru IN.</li>
-    <li><span class="affiliation-date">Dec 2018 – Jan 2019</span> · Research Intern at <a href="https://www.jhu.edu/">Johns Hopkins University</a>, Baltimore USA.</li>
-    <li><span class="affiliation-date">Jul 2016 – May 2020</span> · B.Tech at Department of <a href="https://ee.iitd.ac.in/">Electrical Engineering</a>, <a href="https://home.iitd.ac.in/">IIT Delhi</a>.</li>
+    <li><span class="affiliation-date">Jan 2026 – Aug 2026</span><span>Software Engineer at Morph Systems.</span></li>
+    <li><span class="affiliation-date">Jan 2024 – Dec 2025</span><span>MS in CS at <a href="https://www.sci.pitt.edu/">School of Computing and Information</a>, University of Pittsburgh, Pittsburgh USA.</span></li>
+    <li><span class="affiliation-date">Jan 2024 – Dec 2025</span><span>PhD Dropout at <a href="https://www.sci.pitt.edu/">School of Computing and Information</a>, University of Pittsburgh, Pittsburgh USA.</span></li>
+    <li><span class="affiliation-date">Aug 2022 – Dec 2023</span><span>Data Integration Engineer at <a href="https://c3.ai/">C3 AI</a>, Bengaluru IN.</span></li>
+    <li><span class="affiliation-date">Nov 2021 – Aug 2022</span><span>Data Engineer at <a href="https://www.goldcast.io/">Goldcast</a>, Bengaluru IN.</span></li>
+    <li><span class="affiliation-date">Dec 2020 – Nov 2021</span><span>Machine Learning Engineer at <a href="https://www.brightmoney.co/">Bright Money</a>, Bengaluru IN.</span></li>
+    <li><span class="affiliation-date">Dec 2018 – Jan 2019</span><span>Research Intern at <a href="https://www.jhu.edu/">Johns Hopkins University</a>, Baltimore USA.</span></li>
+    <li><span class="affiliation-date">Jul 2016 – May 2020</span><span>B.Tech at Department of <a href="https://ee.iitd.ac.in/">Electrical Engineering</a>, <a href="https://home.iitd.ac.in/">IIT Delhi</a>.</span></li>
   </ul>
 </section>
 
-<section aria-labelledby="research">
-  <h2 id="research">Research Interests</h2>
-  <p>LLM systems, data management, parallel computing, distributed systems, and ML infrastructure.</p>
+<section aria-labelledby="interests">
+  <h2 id="interests">Other Interests</h2>
+  <p>Running, F1, Ping Pong, Pickleball, Chess, and <a href="travels.html">Travel Photography</a>.</p>
 </section>
 
 <section aria-labelledby="contact">
   <h2 id="contact">Contact</h2>
   <p>Reach out on <a href="https://www.linkedin.com/in/kartikhans/" target="_blank" rel="noopener">LinkedIn</a> for project, internship, or job inquiries.</p>
   <p><a href="https://topmate.io/trippdiv" target="_blank" rel="noopener">Schedule time with me on TopMate</a>.</p>
-</section>
-
-<section aria-labelledby="interests">
-  <h2 id="interests">Other Interests</h2>
-  <p>Running, F1, Ping Pong, Pickleball, Chess, and <a href="travels.html">Travel Photography</a>.</p>
 </section>
 </main>
 
