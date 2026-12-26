@@ -4,13 +4,13 @@
 
 body {
   margin: 0;
-  background: white;
-  color: #272727;
+  background: #fafaf7;
+  color: #222;
   font: 1.0625rem/1.55 Georgia, "Times New Roman", serif;
 }
 
 a {
-  color: #174681;
+  color: #174a7e;
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
@@ -45,13 +45,13 @@ a:hover, a:focus-visible,
 }
 
 .site-nav [aria-current] {
-  color: #272727;
+  color: #222;
   font-weight: bold;
 }
 
 .site-nav {
   padding-block: 1rem;
-  border-bottom: 1px solid #b8b8b8;
+  border-bottom: 1px solid #d5d5cf;
 }
 
 .hero {
@@ -79,7 +79,7 @@ h1 {
 
 .email {
   margin: 0 0 0.75rem;
-  color: #505050;
+  color: #555;
   overflow-wrap: anywhere;
 }
 
@@ -98,7 +98,7 @@ main > section {
 h2 {
   margin: 0 0 0.9rem;
   padding-bottom: 0.25rem;
-  border-bottom: 1px solid #b8b8b8;
+  border-bottom: 1px solid #d5d5cf;
   font-size: 1.5rem;
   line-height: 1.25;
 }
@@ -122,29 +122,34 @@ h2 {
   font: 0.875rem/1.6 ui-monospace, Menlo, monospace;
 }
 
-.resources {
-  color: #505050;
-  display: flow-root;
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.75rem;
+  color: #555;
+  align-items: baseline;
 }
 
-.resources > span, .resources > a {
-  float: left;
-  margin-right: 0.8rem;
-}
-
-.resources summary {
-  display: inline-block;
-  color: #174681;
+.resources button, .resources summary {
+  background: none;
+  padding: 0;
+  border: none;
+  font: inherit;
   cursor: pointer;
-  list-style: none;
+  color: #174a7e;
 }
 
-.resources summary::-webkit-details-marker {
-  display: none;
-}
-
-.resources summary:hover, .resources details[open] summary {
+.resources button:hover, .resources button[aria-expanded="true"] {
   text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.resources p {
+  font: 1rem/1.55 Georgia, serif;
+  max-width: 72ch;
+  margin: 0.65rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid #174a7e;
 }
 
 pre {
@@ -157,8 +162,33 @@ pre {
 
 .affiliations {
   margin: 0;
-  padding: 0;
+  padding: 0 0 0 1.25rem;
   list-style: none;
+}
+
+.affiliations li {
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.affiliations li:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: -1rem;
+  top: 0.8rem;
+  height: 100%;
+  border-left: 1px solid #b7c3cb;
+}
+
+.affiliations li::after {
+  content: "";
+  position: absolute;
+  top: 0.56rem;
+  left: calc(-1rem - 3px);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #174a7e;
 }
 
 .affiliations li {
@@ -168,22 +198,53 @@ pre {
   align-items: baseline;
 }
 
-.affiliations li + li {
-  margin-top: 0.65rem;
+.affiliations li:last-child {
+  padding-bottom: 0;
 }
 
 .affiliation-date {
-  color: #505050;
+  color: #555;
 }
 
 main > section > p {
   margin: 0.35rem 0;
 }
 
-.carbon-badge {
+.notes {
+  list-style: none;
+  padding: 0;
+}
+
+.notes li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  align-items: baseline;
+  padding-block: 0.65rem;
+  border-top: 1px solid #d5d5cf;
+}
+
+.notes:has(li) + .empty-notes {
+  display: none;
+}
+
+.notes time, .efficiency {
+  color: #555;
+  font: 0.875rem/1.65 ui-monospace, Menlo, monospace;
+}
+
+.efficiency summary {
+  cursor: pointer;
+}
+
+.efficiency small {
+  font: 1rem/1.5 Georgia, serif;
+}
+
+.efficiency {
   margin-top: 2rem;
   padding-block: 1rem;
-  border-top: 1px solid #b8b8b8;
+  border-top: 1px solid #d5d5cf;
 }
 
 @media (max-width: 44rem) {
@@ -234,7 +295,7 @@ main > section > p {
 }
 
 .page-description, .post-meta, .blog-meta, .location-date, .coming-soon {
-  color: #505050;
+  color: #555;
 }
 
 .coming-soon, .blog-post, .location-section, .post-header {
@@ -265,7 +326,7 @@ article img {
 }
 
 blockquote {
-  border-left: 3px solid #b8b8b8;
+  border-left: 3px solid #d5d5cf;
   margin-inline: 0;
   padding-left: 1rem;
 }

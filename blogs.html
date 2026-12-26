@@ -5,15 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
-<title>Blog - Kartik Hans</title>
+<title>Research Notebook - Kartik Hans</title>
 <meta name="description" content="Thoughts on distributed systems, LLMs, and software engineering.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Blog - Kartik Hans">
+<meta property="og:title" content="Research Notebook - Kartik Hans">
 <meta property="og:description" content="Thoughts on distributed systems, LLMs, and software engineering.">
 <meta property="og:url" content="https://kartikhans.github.io/blogs.html">
 <meta property="og:image" content="https://kartikhans.github.io/img1.png">
 <meta property="og:image:alt" content="Portrait of Kartik Hans">
 <meta name="twitter:card" content="summary">
+<script defer src="site.js"></script>
 </head>
 
 <body>
@@ -22,71 +23,28 @@
 <nav class="site-nav" aria-label="Main navigation">
   <a href="index.html">Home</a>
   <a href="index.html#publications">Publications</a>
-  <a href="blogs.html" aria-current="page">Blog</a>
+  <a href="blogs.html" aria-current="page">Notes</a>
   <a href="travels.html">Photography</a>
 </nav>
 
 <main class="page">
 
-<h1>Blog</h1>
-<p class="page-description">Thoughts on distributed systems, LLMs, and software engineering.</p>
+<h1>Research Notebook</h1>
+<p class="page-description">Short notes on distributed systems, LLM inference, and software engineering.</p>
 
-<!-- ============================================
-     HOW TO ADD A NEW BLOG POST:
-
-     1. Copy the template below (between START and END)
-     2. Paste it after this comment block
-     3. Update the title, date, tags, excerpt, and link
-     4. For the full blog post, create a new HTML file in /blog/ folder
-     ============================================ -->
-
-<!-- === START BLOG POST TEMPLATE (copy this) ===
-
-<article class="blog-post">
-  <h2><a href="blog/your-post-url.html">Your Blog Post Title</a></h2>
-  <div class="blog-meta">March 22, 2026</div>
-  <div class="blog-tags">
-    <span class="tag">LLM</span>
-    <span class="tag">Systems</span>
-  </div>
-  <p class="blog-excerpt">
-    A brief 2-3 sentence excerpt of your blog post that gives readers
-    an idea of what the post is about...
-  </p>
-  <a href="blog/your-post-url.html" class="read-more">Read more →</a>
-</article>
-
-=== END BLOG POST TEMPLATE === -->
-
-
-<!-- EXAMPLE POST (uncomment when you have content)
-
-<article class="blog-post">
-  <h2><a href="blog/llm-inference-optimization.html">Optimizing LLM Inference at Scale</a></h2>
-  <div class="blog-meta">March 15, 2026</div>
-  <div class="blog-tags">
-    <span class="tag">LLM</span>
-    <span class="tag">Performance</span>
-    <span class="tag">Infrastructure</span>
-  </div>
-  <p class="blog-excerpt">
-    Exploring various techniques for optimizing large language model inference,
-    from batching strategies to KV-cache optimization and quantization approaches.
-  </p>
-  <a href="blog/llm-inference-optimization.html" class="read-more">Read more →</a>
-</article>
-
--->
-
-
-<!-- Coming Soon Message (remove this section when you add posts) -->
-<div class="coming-soon">
-  <h2>Coming Soon</h2>
-  <p>Blog posts will be added here soon. Stay tuned!</p>
-</div>
-
-
+<ul class="notes">
+  <!-- Copy blog/_template.html to blog/slug.html and add the newest entry first.
+  <li><time datetime="YYYY-MM-DD">YYYY-MM-DD</time><a href="blog/slug.html">Note title</a></li>
+  -->
+</ul>
+<p class="empty-notes">No notes published yet. <a href="index.html#publications">Browse papers and summaries</a>.</p>
 </main>
+<footer class="efficiency" hidden>
+  <details>
+    <summary class="load-stats"></summary>
+    <small>First-party resources at load, including this page. Cached files can transfer zero bytes. Third-party traffic is excluded.</small>
+  </details>
+</footer>
 </div>
 </body>
 </html>

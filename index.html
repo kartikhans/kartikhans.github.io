@@ -14,6 +14,7 @@
 <meta property="og:image" content="https://kartikhans.github.io/img1.png">
 <meta property="og:image:alt" content="Portrait of Kartik Hans">
 <meta name="twitter:card" content="summary">
+<script defer src="site.js"></script>
 </head>
 
 <body>
@@ -22,7 +23,7 @@
 <nav class="site-nav" aria-label="Main navigation">
   <a href="index.html" aria-current="page">Home</a>
   <a href="#publications">Publications</a>
-  <a href="blogs.html">Blog</a>
+  <a href="blogs.html">Notes</a>
   <a href="travels.html">Photography</a>
 </nav>
 
@@ -30,7 +31,8 @@
 <header class="hero">
   <div class="hero-intro">
     <h1>Kartik Hans</h1>
-    <p class="bio">I’m a software engineer at <a href="https://www.tensormesh.ai" target="_blank" rel="noopener">Tensormesh</a>, where I work on KV cache optimization for LLM inference. My research spans energy-efficient computing and distributed systems.</p>
+    <p class="bio">I’m a software engineer at <a href="https://www.tensormesh.ai" target="_blank" rel="noopener">Tensormesh</a>, where I focus on optimizing the key-value (KV) cache for large language model inference.</p>
+    <p class="bio">My research spans energy-efficient computing and distributed systems.</p>
     <p class="email">hans[at]sci[dot]pitt[dot]edu</p>
     <div class="social-links">
       <a href="https://www.linkedin.com/in/kartikhans/" target="_blank" rel="noopener">LinkedIn</a>
@@ -41,6 +43,12 @@
   </div>
   <img class="profile-image" src="img1.png" alt="Portrait of Kartik Hans" width="972" height="864">
 </header>
+
+<section aria-labelledby="work">
+  <h2 id="work">Work at Tensormesh</h2>
+  <p>I contribute to LMCache, an open-source KV cache management system, and collaborate with engineering teams across Tensormesh on our Kubernetes-based inference platform. The platform integrates LMCache with Tensormesh’s proprietary KV cache optimizations.</p>
+  <p>I integrated the platform into the inference infrastructure of several of our earliest customers. I also work with our sales team to explain how the platform addresses prospective customers’ technical requirements.</p>
+</section>
 
 <section aria-labelledby="research">
   <h2 id="research">Research Interests</h2>
@@ -56,8 +64,16 @@
     <span>IEEE MDM 2026</span>
     <a href="https://doi.org/10.1109/MDM71479.2026.00036" aria-label="Paper: Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices">[paper]</a>
     <details>
-      <summary aria-label="BibTeX for Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices">[bibtex]</summary>
-      <pre>@inproceedings{hans2026datareduction,
+      <summary>[tldr]</summary>
+      <p id="mdm-tldr">Compressing data before sending it costs battery power too. Whether it pays off depends on how much data you send and the available bandwidth.</p>
+    </details>
+    <details>
+      <summary>[abstract]</summary>
+      <p id="mdm-abstract"><em>Abstract, paraphrased.</em> Battery-powered devices can spend less energy on transmission by reducing the amount of data they send. The study compares that saving with the cost of running lossless, lossy, and learned reduction methods on the device. It explores how data volume and network bandwidth could guide the choice of method.</p>
+    </details>
+    <details>
+      <summary>[bibtex]</summary>
+      <pre id="mdm-bibtex">@inproceedings{hans2026datareduction,
   author = {Kartik Hans and Brian T. Nixon and Panos K. Chrysanthis},
   title = {Exploring Learned Data Reduction for Energy Savings on Battery-Powered Devices},
   booktitle = {2026 27th IEEE International Conference on Mobile Data Management (MDM)},
@@ -77,8 +93,16 @@
     <span>ACM IGSC 2026</span>
     <a href="https://doi.org/10.1145/3797248.3815400" aria-label="Paper: CarbonSim: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions">[paper]</a>
     <details>
-      <summary aria-label="BibTeX for CarbonSim: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions">[bibtex]</summary>
-      <pre>@inproceedings{hans2026carbonsim,
+      <summary>[tldr]</summary>
+      <p id="carbon-tldr">On a clean grid or under light workloads, keeping an older computer can produce fewer emissions than replacing it.</p>
+    </details>
+    <details>
+      <summary>[abstract]</summary>
+      <p id="carbon-abstract"><em>Abstract, paraphrased.</em> CarbonSim compares the emissions of keeping and replacing hardware. It models the carbon cost of manufacturing alongside power consumption, workload scheduling, and changes in the electricity mix over time. Experiments across CPU generations show when energy savings from an upgrade may fall short of its manufacturing cost.</p>
+    </details>
+    <details>
+      <summary>[bibtex]</summary>
+      <pre id="carbon-bibtex">@inproceedings{hans2026carbonsim,
   author = {Kartik Hans and Kaiwen Zhao and Stephen Lee},
   title = {{CarbonSim}: A Lifecycle-Aware Framework for Evaluating Carbon Tradeoffs in Hardware Upgrade Decisions},
   booktitle = {Proceedings of the 16th ACM International Green and Sustainable Computing Conference (IGSC 2026)},
@@ -98,8 +122,16 @@
     <span>USENIX NSDI 2020</span>
     <a href="https://www.usenix.org/conference/nsdi20/presentation/yousefi" aria-label="Paper: Liveness Verification of Stateful Network Functions">[paper]</a>
     <details>
-      <summary aria-label="BibTeX for Liveness Verification of Stateful Network Functions">[bibtex]</summary>
-      <pre>@inproceedings{246364,
+      <summary>[tldr]</summary>
+      <p id="nsdi-tldr">Can a firewall be trusted to eventually block an unwanted connection? This work checks that kind of promise automatically.</p>
+    </details>
+    <details>
+      <summary>[abstract]</summary>
+      <p id="nsdi-abstract"><em>Abstract, paraphrased.</em> A network function can change how it handles packets based on earlier traffic. The paper describes how to model that state and check whether a required action eventually occurs. Encoding the behavior as compact Boolean formulas speeds up verification in a test network of 100 hosts.</p>
+    </details>
+    <details>
+      <summary>[bibtex]</summary>
+      <pre id="nsdi-bibtex">@inproceedings{246364,
   author = {Farnaz Yousefi and Anubhavnidhi Abhashkumar and Kausik Subramanian and Kartik Hans and Soudeh Ghorbani and Aditya Akella},
   title = {Liveness Verification of Stateful Network Functions},
   booktitle = {17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)},
@@ -120,7 +152,7 @@
 <section aria-labelledby="affiliations">
   <h2 id="affiliations">Past Affiliations</h2>
   <ul class="affiliations">
-    <li><span class="affiliation-date">Jan 2026 – Aug 2026</span><span>Software Engineer at Morph Systems.</span></li>
+    <li><span class="affiliation-date">Jan 2026 – Aug 2026</span><span>Software Engineer at a company developing a platform that generates applications from natural language descriptions.</span></li>
     <li><span class="affiliation-date">Jan 2024 – Dec 2025</span><span>MS in CS at <a href="https://www.sci.pitt.edu/">School of Computing and Information</a>, University of Pittsburgh, Pittsburgh USA.</span></li>
     <li><span class="affiliation-date">Jan 2024 – Dec 2025</span><span>PhD Dropout at <a href="https://www.sci.pitt.edu/">School of Computing and Information</a>, University of Pittsburgh, Pittsburgh USA.</span></li>
     <li><span class="affiliation-date">Aug 2022 – Dec 2023</span><span>Data Integration Engineer at <a href="https://c3.ai/">C3 AI</a>, Bengaluru IN.</span></li>
@@ -143,10 +175,16 @@
 </section>
 </main>
 
-<footer class="carbon-badge">
+<footer class="efficiency" hidden>
+  <details>
+    <summary class="load-stats"></summary>
+    <small>First-party resources at load, including this page. Cached files can transfer zero bytes. Third-party traffic is excluded.</small>
+  </details>
+</footer>
+<div class="carbon-badge">
   <div id="wcb" class="carbonbadge"></div>
   <script src="https://unpkg.com/website-carbon-badges@1.1.3/b.min.js" defer></script>
-</footer>
+</div>
 
 </div>
 </body>
